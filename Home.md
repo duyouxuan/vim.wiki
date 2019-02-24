@@ -4,6 +4,7 @@
 Welcome to the vim wiki!
 1. window打开bash，所有的window盘符默认挂载在/mnt下。https://www.cnblogs.com/belic/p/win10_subsystem_mountDisk.html
 2. vim个性化配置：https://blog.csdn.net/mengyafei43/article/details/46559911
+3. 有人定制的一套vim: https://github.com/chxuan/vimplus
 
 
 
